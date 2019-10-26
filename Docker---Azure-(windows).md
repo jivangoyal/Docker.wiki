@@ -6,6 +6,7 @@ To install the Docker Engine - Enterprise on your hosts, Docker provides a OneGe
 1. Open an elevated PowerShell command prompt, and type the following commands.
 
 ` Install-Module DockerMsftProvider -Force`
+
 ` Install-Package Docker -ProviderName DockerMsftProvider -Force`
 
 2. Check if a reboot is required, and if yes, restart your instance:
