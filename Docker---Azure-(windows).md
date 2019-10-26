@@ -3,18 +3,19 @@ https://docs.docker.com/install/windows/docker-ee/
 Install Docker Engine - Enterprise
 To install the Docker Engine - Enterprise on your hosts, Docker provides a OneGet PowerShell Module.
 
-Open an elevated PowerShell command prompt, and type the following commands.
+1. Open an elevated PowerShell command prompt, and type the following commands.
 
 ` Install-Module DockerMsftProvider -Force`
 ` Install-Package Docker -ProviderName DockerMsftProvider -Force`
 
-Check if a reboot is required, and if yes, restart your instance:
+2. Check if a reboot is required, and if yes, restart your instance:
 
 (Install-WindowsFeature Containers).RestartNeeded
 If the output of this command is Yes, then restart the server with:
 
 `Restart-Computer`
-`Test your Docker Engine - Enterprise installation by running the hello-world container.`
+
+3. Test your Docker Engine - Enterprise installation by running the hello-world container.
 
 Windows Server 2019
 
