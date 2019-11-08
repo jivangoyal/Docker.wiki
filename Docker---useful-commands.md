@@ -25,6 +25,12 @@ Remove a container and selectively remove volumes
 
 In this example, the volume for /foo will remain intact, but the volume for /bar will be removed. The same behaviour holds for volumes inherited with --volumes-from.
 
+Stop / remove all Docker containers
+
+`docker stop $(docker ps -a -q)`
+
+`docker rm $(docker ps -a -q)`
+
 Reference: https://www.digitalocean.com/community/tutorials/how-to-remove-docker-images-containers-and-volumes
 
 # Purging All Unused or Dangling Images, Containers, Volumes, and Networks
