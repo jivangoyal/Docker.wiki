@@ -50,10 +50,15 @@ Arguments can be passed to the script using any of the following forms:
 Each argument passed must be prefixed in this way, e.g.
 
 `docker run -t --rm \`
+
     `-v $(pwd -P)/foo.sh:/tmp/dexec/build/foo.sh \`
+
     `dexec/lang-bash foo.sh \`
+
     `--arg='hello world' \`
+
     `--arg=foo \`
+
     `--arg=bar`
 
 
