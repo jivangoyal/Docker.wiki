@@ -49,7 +49,7 @@ Arguments can be passed to the script using any of the following forms:
 `--arg=argument`
 Each argument passed must be prefixed in this way, e.g.
 
-`docker run -t --rm \`
+    `docker run -t --rm \`
 
     `-v $(pwd -P)/foo.sh:/tmp/dexec/build/foo.sh \`
 
