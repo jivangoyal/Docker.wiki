@@ -41,3 +41,22 @@ Docker provides a single command that will clean up any resources — images, co
 To additionally remove any stopped containers and all unused images (not just dangling images), add the -a flag to the command:
 
 `docker system prune -a`
+
+Arguments can be passed to the script using any of the following forms:
+
+`-a argument`
+`--arg argument`
+`--arg=argument`
+Each argument passed must be prefixed in this way, e.g.
+
+`docker run -t --rm \`
+    `-v $(pwd -P)/foo.sh:/tmp/dexec/build/foo.sh \`
+    `dexec/lang-bash foo.sh \`
+    `--arg='hello world' \`
+    `--arg=foo \`
+    `--arg=bar`
+
+
+how do I run commands on an existing container
+
+`docker exec -it 0 bash`
